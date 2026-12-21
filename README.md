@@ -107,4 +107,4 @@ git commit -m "feat: add quality validation and summary"
 git add .
 git commit -m "test: add service tests and API docs"
 ```
-В групповой работе каждый участник делает коммиты от своего аккаунта и указывает реальную роль. Не имитируйте чужую историю.
+
